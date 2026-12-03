@@ -89,11 +89,4 @@ $(document).ready(function () {
         $textarea.remove();
         alert("已複製數字: " + text);
     }
-
-    window.onload = function() {
-        // 頁面完全載入後淡出載入中畫面
-        setTimeout(function () {
-            $('#loading-screen').fadeOut('slow');
-        }, 1000);
-    }
 });
